@@ -72,7 +72,7 @@ Runtime: ~60 s on a laptop CPU, no GPU needed.
 - `scorer_results/candidate_december.png` — provided scorer chart
 - `reports/metrics.json` — fold metrics, feature list, December predictions
 - `reports/model.txt` — LightGBM booster
-- `reports/report.md` — written report
+- `reports/Freight_Rate_Report.docx` — written report (regenerate with `python src/make_report.py`)
 
 ## Limitations
 
