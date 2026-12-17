@@ -70,9 +70,13 @@ Runtime: ~60 s on a laptop CPU, no GPU needed.
 - `validation_predictions.csv` — 12,000 rows, `load_id,predicted_rate`
 - `data/december_chart_inputs.csv` — 31 rows with `predicted_rate` filled
 - `scorer_results/candidate_december.png` — provided scorer chart
+- `reports/Freight_Rate_Report.pdf` — 5-page report (read this first)
+- `reports/figures/` — the six charts used in the report
 - `reports/metrics.json` — fold metrics, feature list, December predictions
 - `reports/model.txt` — LightGBM booster
-- `reports/Freight_Rate_Report.docx` — written report (regenerate with `python src/make_report.py`)
+
+To rebuild the report and its charts: `pip install reportlab pillow` then
+`python src/make_charts.py && python src/make_pdf.py`.
 
 ## Limitations
 
